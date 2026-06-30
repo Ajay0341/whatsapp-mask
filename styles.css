@@ -1,0 +1,51 @@
+:root.meetmask-enabled {
+  --meetmask-blur: blur(8px);
+}
+
+:root.meetmask-enabled[data-ps-sidebarMessageTime="1"] [data-testid="cell-frame-primary-detail"] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-sidebarLastMessage="1"] [data-testid="cell-frame-secondary"] span[dir],
+:root.meetmask-enabled[data-ps-sidebarLastMessage="1"] [data-testid="last-msg-status"] span[dir] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-sidebarContactName="1"] [data-testid="cell-frame-title"] span[title],
+:root.meetmask-enabled[data-ps-sidebarContactName="1"] [data-testid="cell-frame-title"] span[dir] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-sidebarProfileImage="1"] [data-testid="cell-frame-container"] img {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-sidebarEntireRow="1"] [data-testid="cell-frame-container"] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-activeChatOnly="1"][data-ps-sidebarEntireRow="1"] [data-testid="cell-frame-container"] {
+  filter: none !important;
+}
+
+:root.meetmask-enabled[data-ps-activeChatOnly="1"][data-ps-sidebarEntireRow="1"] [aria-selected="true"] [data-testid="cell-frame-container"] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-chatHeaderProfileImage="1"] #main header img {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-chatHeaderContactName="1"] #main header span[title],
+:root.meetmask-enabled[data-ps-chatHeaderContactName="1"] #main header span[dir] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-chatMessages="1"] #main [data-testid="msg-container"],
+:root.meetmask-enabled[data-ps-chatMessages="1"] #main [data-testid^="msg-"] {
+  filter: var(--meetmask-blur) !important;
+}
+
+:root.meetmask-enabled[data-ps-chatEntireArea="1"] #main {
+  filter: var(--meetmask-blur) !important;
+}

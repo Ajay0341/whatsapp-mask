@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MeetMask</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div class="logo-badge" aria-hidden="true">PS</div>
+        <div>
+          <h1>MeetMask</h1>
+          <p class="subhead">WhatsApp screen-share protection</p>
+        </div>
+      </header>
+
+      <section class="status-card" aria-live="polite">
+        <p id="status-title" class="status-title">Checking protection...</p>
+        <p id="meet-status" class="status-note">Detecting Google Meet tabs...</p>
+      </section>
+
+      <section class="mode-group" role="radiogroup" aria-label="Privacy mode">
+        <button id="mode-auto" class="mode-btn recommended" type="button" role="radio" aria-checked="false">
+          <span class="mode-name">Auto Mode</span>
+          <span class="mode-desc">Recommended during calls</span>
+        </button>
+        <button id="mode-on" class="mode-btn" type="button" role="radio" aria-checked="false">
+          <span class="mode-name">Always On</span>
+          <span class="mode-desc">Blur even without Meet</span>
+        </button>
+        <button id="mode-off" class="mode-btn" type="button" role="radio" aria-checked="false">
+          <span class="mode-name">Always Off</span>
+          <span class="mode-desc">Keep WhatsApp fully visible</span>
+        </button>
+      </section>
+
+      <section class="config-card">
+        <h2>Sidebar Controls</h2>
+        <label class="option-row"><input type="checkbox" id="sidebarLastMessage"> Blur last message</label>
+        <label class="option-row"><input type="checkbox" id="sidebarMessageTime"> Blur message timing</label>
+        <label class="option-row"><input type="checkbox" id="sidebarContactName"> Blur contact name</label>
+        <label class="option-row"><input type="checkbox" id="sidebarProfileImage"> Blur profile image</label>
+        <label class="option-row"><input type="checkbox" id="sidebarEntireRow"> Blur full chat row</label>
+        <label class="option-row"><input type="checkbox" id="activeChatOnly"> Only active/selected chat row</label>
+      </section>
+
+      <section class="config-card">
+        <h2>Chat Screen Controls</h2>
+        <label class="option-row"><input type="checkbox" id="chatHeaderContactName"> Blur chat header contact name</label>
+        <label class="option-row"><input type="checkbox" id="chatHeaderProfileImage"> Blur chat header profile image</label>
+        <label class="option-row"><input type="checkbox" id="chatMessages"> Blur message bubbles in open chat</label>
+        <label class="option-row"><input type="checkbox" id="chatEntireArea"> Blur full open chat area</label>
+      </section>
+
+      <div class="footer-row">
+        <button id="refresh" class="link-btn" type="button">Refresh status</button>
+      </div>
+      <p class="hint">Auto Mode blurs message preview and timing whenever a Google Meet tab is open.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
